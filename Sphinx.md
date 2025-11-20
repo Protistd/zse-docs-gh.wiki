@@ -16,3 +16,5 @@ sphinx-quickstart
 sphinx-build -b [format] [sourcedir] [builddir]
 
 sphinx-build -b html katalogKlas mojaDokumentacja
+<img width="1917" height="910" alt="Zrzut ekranu z 2025-11-20 15-04-07" src="https://github.com/user-attachments/assets/e9c75908-d12f-4fe1-8b21-e01d1467977d" />
+<img width="959" height="635" alt="displayImage" src="https://github.com/user-attachments/assets/d45f8aa8-12e1-41de-9d48-32838f2991ed" />
