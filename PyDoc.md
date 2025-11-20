@@ -14,8 +14,8 @@ pydoc -w MojaKlasa
 pydoc -w MojModul/MojaKlasa
 
 Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
-<img width="1917" height="910" alt="Zrzut ekranu z 2025-11-20 14-28-18" src="https://github.com/user-attachments/assets/1fb6381a-7228-43eb-9bd1-c1e649614b62" />
 
 python3 -m pydoc -w MojaKlasa
 
 python3 -m pydoc -w MojModul/MojaKlasa
+<img width="1917" height="910" alt="Zrzut ekranu z 2025-11-20 14-28-18" src="https://github.com/user-attachments/assets/1fb6381a-7228-43eb-9bd1-c1e649614b62" />
