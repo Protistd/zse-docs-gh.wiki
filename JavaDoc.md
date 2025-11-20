@@ -12,5 +12,5 @@ javadoc [packages|source-files] [options][@files]
 
 javadoc MojaKlasa.java
 
-*javadoc *.java*
+javadoc *.java
 <img width="1917" height="910" alt="Zrzut ekranu z 2025-11-20 14-24-58" src="https://github.com/user-attachments/assets/535d433e-4b94-42ce-a3fa-3dd68c4e2d3a" />
